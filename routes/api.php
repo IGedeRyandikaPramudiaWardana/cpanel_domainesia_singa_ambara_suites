@@ -22,6 +22,11 @@ Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
 Route::post('/verify-otp', [AuthController::class, 'verifyOtp']);
 
+// Tambahkan ini untuk menangani redirect "Guest"
+Route::get('/login', function () {
+    return response()->json(['message' => 'Unauthorized / Belum Login'], 401);
+})->name('login');
+
 Route::post('/forgot-password', [AuthController::class, 'forgotPassword']);
 Route::post('/reset-password', [AuthController::class, 'resetPassword']);
 

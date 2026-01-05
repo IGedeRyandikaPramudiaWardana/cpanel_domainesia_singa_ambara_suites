@@ -34,9 +34,9 @@ return [
             'url' => env('DATABASE_URL'),
             'host' => '127.0.0.1',           // Hardcode IP
             'port' => '3306',                // Hardcode Port
-            'database' => 'singa_ambara_db', // Hardcode Nama DB
-            'username' => 'root',            // Hardcode User Laragon
-            'password' => '',                // Hardcode Password Kosong
+            'database' => 'singa070_singa_ambara_db', // Hardcode Nama DB
+            'username' => 'singa070_ryandika06',            // Hardcode User Laragon
+            'password' => 'DazaiSan062421',                // Hardcode Password Kosong
             'unix_socket' => env('DB_SOCKET', ''),
             'charset' => 'utf8mb4',
             'collation' => 'utf8mb4_unicode_ci',
